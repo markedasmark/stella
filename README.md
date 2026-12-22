@@ -14,3 +14,6 @@ stella is the standard configuration of the stellarium operating system, it is c
 | ZShell | Shell |
 | eza | Directory lister |
 | PFetch | Pretty sysinfo (optional) |
+---
+## Installation
+very simple just move dotconfig to ~/.config, zshrc to ~/.zshrc and hi to ~/hi
