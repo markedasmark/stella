@@ -1,6 +1,5 @@
 [config.wallpaper]
-command = "wbg"
-arguments = ["--stretch"]
+command = "wbg {{ image }} --stretch"
 set = true
 
 [templates.alacritty]
