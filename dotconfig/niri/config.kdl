@@ -14,7 +14,7 @@ spawn-at-startup "/usr/libexec/pipewire-launcher"
 spawn-at-startup "/usr/libexec/xdg-desktop-portal-gnome"
 spawn-at-startup "/usr/libexec/xdg-desktop-portal"
 spawn-at-startup "muon"
-spawn-at-startup "wbg" "/home/grace/hi" "--stretch"
+spawn-sh-at-startup "wbg" "~/hi" "--stretch"
 
 // =======================================================
 // LAYER/WINDOW RULES (OVERLAYS / BACKDROPS)
